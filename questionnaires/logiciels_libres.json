@@ -1,0 +1,117 @@
+{
+  "title": "QCM 4e TTI : Les Logiciels Libres et Formats Ouverts",
+  "quiz": {
+    "questions": [
+      {
+        "question": "1. D'après la Free Software Foundation (FSF), combien de libertés fondamentales définissent un logiciel libre ?",
+        "options": [
+          "4 libertés (utiliser, étudier, modifier et redistribuer)",
+          "2 libertés (télécharger gratuitement et supprimer)",
+          "1 seule liberté (ne rien payer à l'installation)",
+          "10 libertés (incluant un support technique téléphonique gratuit)"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "2. Quelle est la différence essentielle entre un logiciel libre et un logiciel gratuit (freeware ou gratuiciel) ?",
+        "options": [
+          "Un gratuiciel n'est utilisable que pendant 30 jours, contrairement au logiciel libre",
+          "Un gratuiciel est gratuit mais son code source reste secret, alors qu'un logiciel libre garantit l'accès au code et sa modification",
+          "Un logiciel libre est toujours développé par une seule personne, alors qu'un gratuiciel l'est par une multinationale",
+          "Il n'y a aucune différence, ce sont deux termes parfaitement synonymes"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "3. Pourquoi l'accès au code source est-il absolument indispensable pour qu'un logiciel soit considéré comme libre ?",
+        "options": [
+          "Pour permettre à l'ordinateur de démarrer sans système d'exploitation",
+          "Pour que le logiciel prenne moins de place sur le disque dur",
+          "Pour que n'importe qui puisse étudier son fonctionnement, l'adapter ou corriger des bugs",
+          "Pour empêcher les utilisateurs de copier le programme sur une clé USB"
+        ],
+        "correct": 2
+      },
+      {
+        "question": "4. Quel est le principe fondamental du « Copyleft » incarné notamment par la licence GNU GPL ?",
+        "options": [
+          "Il interdit formellement de partager le logiciel avec d'autres personnes",
+          "Il oblige toute personne redistribuant le logiciel (modifié ou non) à conserver les mêmes libertés et la même licence",
+          "Il supprime totalement le droit d'auteur de l'auteur original",
+          "Il autorise une entreprise à privatiser le code source sans rien publier"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "5. En bureautique et sur le Web, qu'est-ce qu'un « format ouvert » (comme le format OpenDocument .odt ou le format vectoriel SVG) ?",
+        "options": [
+          "Un format dont les spécifications techniques sont publiques, ouvertes et utilisables librement par tout logiciel sans redevance",
+          "Un fichier qu'on ne peut ouvrir qu'avec un mot de passe public",
+          "Un format réservé exclusivement au système d'exploitation Linux",
+          "Un fichier qui supprime automatiquement toutes les données confidentielles à l'enregistrement"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "6. Dans le cadre de tes cours d'informatique, ton professeur te demande d'éditer une image matricielle avec une alternative libre et gratuite à Adobe Photoshop. Quel logiciel choisis-tu ?",
+        "options": [
+          "GIMP",
+          "Microsoft Paint",
+          "Canva",
+          "Autodesk AutoCAD"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "7. Pourquoi affirme-t-on souvent qu'un logiciel libre offre de meilleures garanties en matière de sécurité et de respect de la vie privée ?",
+        "options": [
+          "Parce qu'aucun pirate informatique ne s'intéresse aux logiciels libres",
+          "Parce que son code source peut être audité publiquement par la communauté pour détecter rapidement les failles et d'éventuelles portes dérobées",
+          "Parce qu'un logiciel libre intègre systématiquement un antivirus commercial",
+          "Parce qu'un logiciel libre est techniquement incapable d'établir une connexion à Internet"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "8. Lors d'un projet collaboratif (UAA 4), ton équipe réutilise une bibliothèque sous licence GNU GPL pour développer une application que vous distribuez. Quelle règle devez-vous impérativement respecter ?",
+        "options": [
+          "Vendre votre application à un tarif fixé par la Free Software Foundation",
+          "Masquer le nom des auteurs originaux et fermer votre code pour préserver votre travail",
+          "Publier également le code source complet de votre application modifiée sous une licence compatible avec la GPL",
+          "Envoyer une lettre recommandée au créateur du noyau Linux pour obtenir une dérogation"
+        ],
+        "correct": 2
+      },
+      {
+        "question": "9. Quel risque majeur une organisation ou une école évite-t-elle en choisissant des logiciels libres et des formats ouverts plutôt que des solutions propriétaires fermées ?",
+        "options": [
+          "L'enfermement propriétaire (vendor lock-in), qui la rend dépendante des hausses de prix, des formats et des décisions d'un unique éditeur",
+          "L'obligation de renouveler tout le parc informatique chaque semestre",
+          "L'obligation légale de n'utiliser que des claviers fabriqués en Belgique",
+          "L'impossibilité de sauvegarder ses documents sur un disque dur externe"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "10. Quelle est la distinction principale entre une licence libre permissive (comme la licence MIT ou Apache) et une licence avec Copyleft fort (comme la licence GNU GPL) ?",
+        "options": [
+          "La licence MIT interdit toute utilisation dans le commerce, alors que la GPL l'encourage",
+          "La licence MIT permet d'intégrer le code dans un logiciel qui redeviendra propriétaire et fermé, alors que la GPL impose de maintenir l'ensemble sous licence libre",
+          "La licence GPL est payante alors que la licence MIT est gratuite",
+          "La licence MIT n'est valable que pour les téléphones portables"
+        ],
+        "correct": 1
+      }
+    ],
+    "results": {
+      "excellent": "Remarquable ! Tu maîtrises parfaitement les principes, les licences et les enjeux éthiques et techniques des logiciels libres.",
+      "good": "Très bon travail ! Tu as d'excellents réflexes sur le libre, veille simplement à bien consolider les nuances entre les licences.",
+      "average": "Résultat encourageant, mais relis bien la distinction essentielle entre gratuité et liberté ainsi que les règles du copyleft.",
+      "bad": "Des notions importantes restent à acquérir. Prends le temps de revoir les 4 libertés fondamentales et le rôle du code source !"
+    },
+    "intro": {
+      "line1": "Ce questionnaire comporte 10 questions sur les logiciels libres, les licences et les formats ouverts (4e TTI).",
+      "line2": "Lis attentivement chaque question et clique sur la réponse qui te semble exacte."
+    }
+  }
+}
